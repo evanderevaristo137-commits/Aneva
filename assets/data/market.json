@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:33:05.593Z",
+  "updatedAt": "2026-12-02T00:32:46.507Z",
   "items": [
     {
       "id": "usdaoa",
@@ -7,13 +7,13 @@
         "pt": "USD/AOA",
         "en": "USD/AOA"
       },
-      "value": 922.36,
+      "value": 930.14,
       "dec": 2,
       "pre": "",
       "suf": "",
-      "chg": -0.5,
+      "chg": 0.84,
       "chgType": "pct",
-      "dir": "good",
+      "dir": "bad",
       "src": "auto"
     },
     {
@@ -22,13 +22,13 @@
         "pt": "EUR/AOA",
         "en": "EUR/AOA"
       },
-      "value": 1008.8,
+      "value": 1011.74,
       "dec": 2,
       "pre": "",
       "suf": "",
-      "chg": -0.82,
+      "chg": 0.29,
       "chgType": "pct",
-      "dir": "good",
+      "dir": "bad",
       "src": "auto"
     },
     {
@@ -37,13 +37,13 @@
         "pt": "GBP/AOA",
         "en": "GBP/AOA"
       },
-      "value": 1208.15,
+      "value": 1212.05,
       "dec": 2,
       "pre": "",
       "suf": "",
-      "chg": -0.55,
+      "chg": 0.32,
       "chgType": "pct",
-      "dir": "good",
+      "dir": "bad",
       "src": "auto"
     },
     {
@@ -52,11 +52,11 @@
         "pt": "ZAR/AOA",
         "en": "ZAR/AOA"
       },
-      "value": 53.11,
+      "value": 53.45,
       "dec": 2,
       "pre": "",
       "suf": "",
-      "chg": 0.47,
+      "chg": 0.64,
       "chgType": "pct",
       "dir": "bad",
       "src": "auto"
@@ -184,7 +184,7 @@
   ],
   "log": [
     "câmbio: ok (API de mercado)",
-    "commodities: 1/4 atualizadas (Yahoo)",
+    "commodities: FALHOU — mantidos valores anteriores",
     "BNA: sem dados (definir BNA_URL) — valor manual mantido",
     "BODIVA: sem dados (definir BODIVA_URL) — valor manual mantido"
   ]
