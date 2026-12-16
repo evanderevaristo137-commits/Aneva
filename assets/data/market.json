@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:39:23.275Z",
+  "updatedAt": "2026-12-16T16:22:41.242Z",
   "items": [
     {
       "id": "usdaoa",
@@ -11,9 +11,9 @@
       "dec": 2,
       "pre": "",
       "suf": "",
-      "chg": 0.82,
+      "chg": 0,
       "chgType": "pct",
-      "dir": "bad",
+      "dir": "flat",
       "src": "auto"
     },
     {
@@ -26,9 +26,9 @@
       "dec": 2,
       "pre": "",
       "suf": "",
-      "chg": 0.52,
+      "chg": 0,
       "chgType": "pct",
-      "dir": "bad",
+      "dir": "flat",
       "src": "auto"
     },
     {
@@ -41,9 +41,9 @@
       "dec": 2,
       "pre": "",
       "suf": "",
-      "chg": 0.19,
+      "chg": 0,
       "chgType": "pct",
-      "dir": "bad",
+      "dir": "flat",
       "src": "auto"
     },
     {
@@ -56,9 +56,9 @@
       "dec": 2,
       "pre": "",
       "suf": "",
-      "chg": -0.11,
+      "chg": 0,
       "chgType": "pct",
-      "dir": "good",
+      "dir": "flat",
       "src": "auto"
     },
     {
