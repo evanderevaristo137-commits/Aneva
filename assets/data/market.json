@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:52:20.498Z",
+  "updatedAt": "2026-12-25T12:43:49.161Z",
   "items": [
     {
       "id": "usdaoa",
@@ -7,13 +7,13 @@
         "pt": "USD/AOA",
         "en": "USD/AOA"
       },
-      "value": 926.49,
+      "value": 927.34,
       "dec": 2,
       "pre": "",
       "suf": "",
-      "chg": -0.04,
+      "chg": 0.09,
       "chgType": "pct",
-      "dir": "good",
+      "dir": "bad",
       "src": "auto"
     },
     {
@@ -22,13 +22,13 @@
         "pt": "EUR/AOA",
         "en": "EUR/AOA"
       },
-      "value": 989.31,
+      "value": 992.58,
       "dec": 2,
       "pre": "",
       "suf": "",
-      "chg": -0.27,
+      "chg": 0.33,
       "chgType": "pct",
-      "dir": "good",
+      "dir": "bad",
       "src": "auto"
     },
     {
@@ -37,13 +37,13 @@
         "pt": "GBP/AOA",
         "en": "GBP/AOA"
       },
-      "value": 1181.51,
+      "value": 1185.35,
       "dec": 2,
       "pre": "",
       "suf": "",
-      "chg": -0.33,
+      "chg": 0.33,
       "chgType": "pct",
-      "dir": "good",
+      "dir": "bad",
       "src": "auto"
     },
     {
@@ -52,11 +52,11 @@
         "pt": "ZAR/AOA",
         "en": "ZAR/AOA"
       },
-      "value": 52.07,
+      "value": 52.29,
       "dec": 2,
       "pre": "",
       "suf": "",
-      "chg": 0.08,
+      "chg": 0.42,
       "chgType": "pct",
       "dir": "bad",
       "src": "auto"
